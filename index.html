@@ -410,6 +410,11 @@
     padding: 4px 10px; border-radius: 999px; background: var(--pop-soft); color: var(--pop); white-space: nowrap;
     display: inline-flex; align-items: center; gap: 4px;
   }
+  .pub-item-book { align-items: center; }
+  .pub-cover {
+    width: 54px; height: auto; border-radius: 4px; flex: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
 
   /* contact */
   .contact-card {
@@ -507,6 +512,16 @@
 
       <p class="subhead" id="publications">Publications</p>
       <div class="pub-list">
+        <div class="pub-item pub-item-book">
+          <img class="pub-cover" src="assets/book-educating-ai-era-cover.jpg" alt="Cover of Educating in the AI Era by Dr. Mark Taormino" loading="lazy">
+          <div>
+            <h3><a href="https://www.amazon.com/dp/B0HSWG9TQT" target="_blank" rel="noopener noreferrer">Educating in the AI Era</a></h3>
+            <p class="pub-subtitle">Design, Build, and Lead Purposeful AI-Assisted Learning</p>
+          </div>
+          <div class="pub-meta">
+            <span class="pub-source">Paperback · Amazon</span>
+          </div>
+        </div>
         <div class="pub-item">
           <div>
             <h3><a href="https://www.ecampusnews.com/ai-in-education/2026/11/30/the-three-legged-stool-of-ai-faculty-development/" target="_blank" rel="noopener noreferrer">The Three-Legged Stool of AI Faculty Development</a></h3>
