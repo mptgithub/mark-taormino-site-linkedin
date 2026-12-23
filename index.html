@@ -138,6 +138,29 @@
   nav.links a { font-size: 0.88rem; font-weight: 600; text-decoration: none; color: var(--ink-soft); transition: color 0.15s ease; }
   nav.links a:hover { color: var(--accent); }
 
+  /* ---------- hero banner (speaking photo) ---------- */
+  .hero-banner { position: relative; width: 100%; height: clamp(260px, 38vw, 480px); overflow: hidden; }
+  .hero-banner img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 30%; display: block; }
+  .hero-banner::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,8,4,0) 40%, rgba(10,8,4,0.86) 100%);
+  }
+  .hero-banner-copy {
+    position: absolute; left: 0; right: 0; bottom: clamp(18px, 3.5vw, 36px);
+    padding: 0 clamp(20px, 5vw, 48px); max-width: 1080px; margin: 0 auto; color: #fff; z-index: 1;
+  }
+  .hero-banner-eyebrow {
+    display: inline-block; font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
+    color: #1a1309; background: var(--gold); padding: 4px 11px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .hero-banner-quote {
+    font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 600;
+    font-size: clamp(1.25rem, 3vw, 2.05rem); line-height: 1.28; max-width: 58ch;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.55); margin: 0; text-wrap: balance;
+  }
+  @media (max-width: 560px) { .hero-banner { height: 62vw; } }
+
   /* ---------- hero ---------- */
   .hero {
     padding: clamp(18px, 3vw, 32px) 0 clamp(14px, 2vw, 24px);
@@ -463,6 +486,14 @@
     </nav>
   </div>
 </header>
+
+<section class="hero-banner" aria-label="Dr. Mark Taormino speaking to a room of educators">
+  <img src="assets/hero-banner-speaking.jpg" alt="Dr. Mark Taormino speaking on stage to a room of educators" loading="eager">
+  <div class="hero-banner-copy">
+    <span class="hero-banner-eyebrow">Keynote Speaker</span>
+    <p class="hero-banner-quote">&ldquo;Group Therapy for the AI&nbsp;Weary Professor: You Are Not Alone&rdquo;</p>
+  </div>
+</section>
 
 <main id="top">
   <section class="hero" style="border-top:none;">
